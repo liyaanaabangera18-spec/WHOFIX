@@ -1,6 +1,10 @@
 # WhoFix
 
+## About
+
 WhoFix is a civic-tech prototype for Mumbai residents. It helps you find the office responsible for a local issue, prepare a complaint, and keep track of the updates you receive after filing it.
+
+The project brings ward lookup, complaint drafting, and follow-up into one place. Residents submit their complaints through official channels and can record the acknowledgement number in WhoFix to keep their own timeline.
 
 ## Try it locally
 
